@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hidden Gems: Secret Spots Around Houston</title>
+    <meta name="description" content="Discover Houston's best kept secrets - hidden gems and local spots only locals know about">
+    
+    <!-- PicoCSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    
+    <!-- Custom Houston-themed styles -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <main class="container">
+        <!-- Header Section -->
+        <header class="hero-section">
+            <h1>🏙️ Hidden Gems: Secret Spots Around Houston</h1>
+            <p class="hero-subtitle">
+                Discover the places only locals know about. From underground art installations to hidden gardens, 
+                explore Houston's most intriguing secret spots.
+            </p>
+            <div class="hero-stats">
+                <span class="stat">📍 {{gems.length}} Hidden Locations</span>
+                <span class="stat">🎯 All Neighborhoods</span>
+                <span class="stat">✨ Local Insider Tips</span>
+            </div>
+        </header>
+
+        <!-- Filter Section (Optional Enhancement) -->
+        <section class="filter-section">
+            <h2>Explore by Category</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">All Gems</button>
+                <button class="filter-btn" data-category="culture">Culture</button>
+                <button class="filter-btn" data-category="art">Art</button>
+                <button class="filter-btn" data-category="nature">Nature</button>
+                <button class="filter-btn" data-category="food">Food</button>
+                <button class="filter-btn" data-category="history">History</button>
+            </div>
+        </section>
+
+        <!-- Gems Grid -->
+        <section class="gems-section">
+            <h2>Hidden Gems</h2>
+            <div class="gems-grid" id="gems-container">
+                {{gems-list}}
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>
+                <strong>Houston Hidden Gems</strong> - Discovering the heart of Space City, one secret spot at a time. 🚀
+            </p>
+            <p><small>Built with ❤️ for Houston locals and curious visitors</small></p>
+        </footer>
+    </main>
+
+    <!-- JavaScript for interactions -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,562 @@
+/* Houston Hidden Gems - Custom Styles */
+/* Space City Color Palette */
+:root {
+  --houston-blue: #003366;
+  --space-orange: #ff6b35;
+  --bayou-teal: #4a90a4;
+  --cloud-white: #f8f9fa;
+  --steel-gray: #6c757d;
+  --sunset-coral: #ff8c69;
+  --moon-silver: #e9ecef;
+}
+
+/* Global Styles */
+body {
+  background: linear-gradient(135deg, var(--cloud-white) 0%, var(--moon-silver) 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Hero Section */
+.hero-section {
+  text-align: center;
+  padding: 3rem 0;
+  background: linear-gradient(135deg, var(--houston-blue) 0%, var(--bayou-teal) 100%);
+  color: white;
+  border-radius: 1rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 51, 102, 0.3);
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+/* Filter Section */
+.filter-section {
+  margin-bottom: 3rem;
+  text-align: center;
+}
+
+.filter-section h2 {
+  color: var(--houston-blue);
+  margin-bottom: 1.5rem;
+}
+
+.filter-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: var(--moon-silver);
+  border: 2px solid var(--steel-gray);
+  color: var(--houston-blue);
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--space-orange);
+  color: white;
+  border-color: var(--space-orange);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+}
+
+/* Gems Grid */
+.gems-section h2 {
+  color: var(--houston-blue);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.gems-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.gem-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.gem-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 51, 102, 0.2);
+  border-color: var(--space-orange);
+}
+
+.gem-card header h3 {
+  color: var(--houston-blue);
+  margin-bottom: 0.5rem;
+  font-size: 1.4rem;
+}
+
+.gem-meta {
+  color: var(--steel-gray);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.gem-meta .category {
+  background: var(--bayou-teal);
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.gem-meta .neighborhood {
+  font-weight: 600;
+}
+
+.gem-meta .cost {
+  color: var(--space-orange);
+  font-weight: 600;
+}
+
+.gem-description {
+  color: var(--steel-gray);
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.gem-card footer {
+  text-align: right;
+}
+
+.gem-card footer small {
+  color: var(--space-orange);
+  font-weight: 600;
+}
+
+/* Detail Page Styles */
+.back-nav {
+  margin-bottom: 2rem;
+}
+
+.back-link {
+  color: var(--houston-blue);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--houston-blue);
+  border-radius: 2rem;
+  transition: all 0.3s ease;
+}
+
+.back-link:hover {
+  background: var(--houston-blue);
+  color: white;
+}
+
+.gem-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.gem-meta-badge {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.category-tag,
+.neighborhood-tag,
+.cost-tag {
+  padding: 0.5rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.category-tag {
+  background: var(--bayou-teal);
+  color: white;
+}
+
+.neighborhood-tag {
+  background: var(--steel-gray);
+  color: white;
+}
+
+.cost-tag {
+  background: var(--space-orange);
+  color: white;
+}
+
+.gem-header h1 {
+  color: var(--houston-blue);
+  font-size: 2.5rem;
+  margin: 0;
+}
+
+.image-placeholder {
+  background: linear-gradient(135deg, var(--moon-silver) 0%, var(--steel-gray) 100%);
+  border-radius: 1rem;
+  padding: 4rem 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+  border: 3px dashed var(--bayou-teal);
+}
+
+.placeholder-content {
+  color: var(--steel-gray);
+}
+
+.placeholder-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.detail-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.detail-card h2,
+.detail-card h3 {
+  color: var(--houston-blue);
+  margin-bottom: 1rem;
+}
+
+.main-description {
+  grid-row: span 2;
+}
+
+.main-description p {
+  line-height: 1.8;
+  color: var(--steel-gray);
+  font-size: 1.1rem;
+}
+
+.quick-info dl {
+  display: grid;
+  gap: 1rem;
+}
+
+.quick-info dt {
+  font-weight: 600;
+  color: var(--houston-blue);
+}
+
+.quick-info dd {
+  color: var(--steel-gray);
+  margin: 0;
+}
+
+.insider-tip {
+  background: linear-gradient(135deg, var(--space-orange) 0%, var(--sunset-coral) 100%);
+  color: white;
+}
+
+.insider-tip h3 {
+  color: white;
+}
+
+.share-section,
+.related-gems {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.share-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.share-btn,
+.explore-more-btn {
+  background: var(--houston-blue);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 2rem;
+  cursor: pointer;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.share-btn:hover,
+.explore-more-btn:hover {
+  background: var(--space-orange);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+}
+
+/* 404 Page Styles */
+.error-hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, var(--houston-blue) 0%, var(--bayou-teal) 100%);
+  color: white;
+  border-radius: 1rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 51, 102, 0.3);
+}
+
+.error-icon {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+}
+
+.error-icon .rocket,
+.error-icon .question-mark {
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+
+.error-icon .question-mark {
+  animation-delay: 1.5s;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.error-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.error-message .lead {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+  opacity: 0.9;
+}
+
+.error-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin: 3rem 0;
+}
+
+.error-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.error-card h3 {
+  color: var(--sunset-coral);
+  margin-bottom: 1rem;
+}
+
+.error-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 3rem 0;
+  flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary {
+  background: var(--space-orange);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--sunset-coral);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: var(--houston-blue);
+}
+
+.houston-facts {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 1rem;
+  margin-top: 3rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.houston-facts h3 {
+  color: var(--sunset-coral);
+  margin-bottom: 2rem;
+}
+
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.fact-item {
+  text-align: center;
+}
+
+.fact-item strong {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+/* Footer */
+.app-footer {
+  text-align: center;
+  padding: 2rem;
+  background: var(--houston-blue);
+  color: white;
+  border-radius: 1rem;
+  margin-top: 3rem;
+}
+
+.app-footer p {
+  margin: 0.5rem 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero-section h1 {
+    font-size: 2rem;
+  }
+  
+  .hero-stats {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .gems-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .error-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .error-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .filter-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .share-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem 0.5rem;
+  }
+  
+  .gem-card,
+  .detail-card,
+  .error-card {
+    padding: 1rem;
+  }
+  
+  .hero-section,
+  .error-hero {
+    padding: 2rem 1rem;
+  }
+}

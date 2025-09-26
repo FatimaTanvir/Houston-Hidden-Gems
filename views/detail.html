@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{gem-name}} - Houston Hidden Gems</title>
+    <meta name="description" content="Discover {{gem-name}} in {{gem-neighborhood}} - {{gem-description}}">
+    
+    <!-- PicoCSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+    
+    <!-- Custom Houston-themed styles -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <main class="container">
+        <!-- Back Navigation -->
+        <nav class="back-nav">
+            <a href="/" class="back-link">← Back to All Gems</a>
+        </nav>
+
+        <!-- Gem Header -->
+        <header class="gem-header">
+            <div class="gem-meta-badge">
+                <span class="category-tag">{{gem-category}}</span>
+                <span class="neighborhood-tag">{{gem-neighborhood}}</span>
+                <span class="cost-tag">{{gem-cost}}</span>
+            </div>
+            <h1>{{gem-name}}</h1>
+        </header>
+
+        <!-- Gem Image Placeholder -->
+        <section class="gem-image-section">
+            <div class="image-placeholder">
+                <div class="placeholder-content">
+                    <span class="placeholder-icon">📸</span>
+                    <p>Image of {{gem-name}}</p>
+                    <small>{{gem-image}}</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gem Details -->
+        <section class="gem-details">
+            <div class="details-grid">
+                <!-- Main Description -->
+                <article class="detail-card main-description">
+                    <h2>About This Hidden Gem</h2>
+                    <p>{{gem-description}}</p>
+                </article>
+
+                <!-- Quick Info -->
+                <aside class="detail-card quick-info">
+                    <h3>Quick Info</h3>
+                    <dl>
+                        <dt>Neighborhood</dt>
+                        <dd>{{gem-neighborhood}}</dd>
+                        
+                        <dt>Accessibility</dt>
+                        <dd>{{gem-accessibility}}</dd>
+                        
+                        <dt>Cost Level</dt>
+                        <dd>{{gem-cost}}</dd>
+                        
+                        <dt>Best Time to Visit</dt>
+                        <dd>{{gem-best-time}}</dd>
+                    </dl>
+                </aside>
+
+                <!-- Insider Tip -->
+                <article class="detail-card insider-tip">
+                    <h3>🎯 Insider Tip</h3>
+                    <p>{{gem-insider-tip}}</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Share Section -->
+        <section class="share-section">
+            <h3>Share This Gem</h3>
+            <p>Found a cool spot? Let others discover Houston's hidden treasures!</p>
+            <div class="share-buttons">
+                <button class="share-btn" onclick="shareGem()">📱 Share</button>
+                <button class="share-btn" onclick="copyLink()">🔗 Copy Link</button>
+            </div>
+        </section>
+
+        <!-- Related Gems (Optional) -->
+        <section class="related-gems">
+            <h3>More Hidden Gems Nearby</h3>
+            <p>Explore other secret spots around Houston</p>
+            <a href="/" class="explore-more-btn">Discover All Gems →</a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <p>
+                <strong>Houston Hidden Gems</strong> - Discovering the heart of Space City, one secret spot at a time. 🚀
+            </p>
+        </footer>
+    </main>
+
+    <!-- JavaScript for interactions -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

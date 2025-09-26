@@ -1,0 +1,19 @@
+{
+  "name": "houston-hidden-gems",
+  "version": "1.0.0",
+  "description": "A web app showcasing hidden gems and secret spots around Houston",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["houston", "hidden-gems", "travel", "local-spots"],
+  "author": "Fatima Tanvir",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
